@@ -11,6 +11,14 @@ This is a full-stack application workflow tracker built for the Junior-Mid Djang
 
 ## Setup Instructions
 
+## Prerequisites
+
+Before running the application, ensure you have the following installed:
+* **Python:** 3.10 or higher
+* **Node.js:** 18.0 or higher (LTS recommended)
+* **npm:** 9.0 or higher
+
+  
 ### 1. How to run the backend
 1. Navigate to the backend directory: `cd backend`
 2. Create a virtual environment: `python -m venv venv`

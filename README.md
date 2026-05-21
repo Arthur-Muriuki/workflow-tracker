@@ -1,3 +1,9 @@
+# Submission Details
+**Name:** ARTHUR MURIUKI MUIRURI 
+**Email:** arthurmuriuki06@gmail.com
+
+---
+
 # Mini Application Workflow Tracker
 
 This is a full-stack application workflow tracker built for the Junior-Mid Django/React Full-Stack Developer take-home assignment. It features a Django backend utilizing Django Ninja for the API, and a React frontend (via Vite) styled with Tailwind CSS.

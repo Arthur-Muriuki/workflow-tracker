@@ -46,3 +46,20 @@ Make sure your virtual environment is activated and you are in the `backend` dir
 2. **Form Validation & Error Handling:** Add more robust frontend validation (e.g., React Hook Form + Zod) and elegant toast notifications for API errors rather than standard alerts.
 3. **Testing:** Write unit tests for the Django Ninja endpoints to ensure the state machine transitions cannot be bypassed, and React Testing Library tests for the UI components.
 4. **Pagination:** Implement backend pagination and frontend infinite scroll or page numbers on the `ApplicationList` to handle a large database of applications.
+
+## Project Showcase
+
+### Application Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### Create New Application
+![Create Form](./screenshots/create_form.png)
+
+### Application types
+![Create Form](./screenshots/application_type.png)
+
+### Reviewer Decision Workflow
+![Decision View](./screenshots/decision_view.png)
+
+### Interactive API Documentation (Django Ninja)
+![API Docs](./screenshots/api_docs.png)
